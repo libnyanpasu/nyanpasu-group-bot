@@ -190,7 +190,7 @@ importers:
         version: 2.0.2(grammy@1.46.0(supports-color@10.2.2))(supports-color@10.2.2)
       drizzle-orm:
         specifier: ^0.45.4
-        version: 0.45.4(@cloudflare/workers-types@5.20261125.1)
+        version: 0.45.4(@cloudflare/workers-types@5.20261210.1)
       grammy:
         specifier: ^1.46.0
         version: 1.46.0(supports-color@10.2.2)
@@ -200,7 +200,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20261010.1
-        version: 5.20261125.1
+        version: 5.20261210.1
       '@types/node':
         specifier: ^26.6.5
         version: 26.6.12
@@ -274,11 +274,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-types@5.20261125.1':
-    resolution: {integrity: sha512-FBFIY/srJZZtZjxyH56AerZ0ZDbhr6Ifa5O707q0f7YzHmzqd+2zD3vG6d8cAcSDL/heJvsP7eEAsYRLFd7jpw==}
-
   '@cloudflare/workers-types@5.20261208.1':
     resolution: {integrity: sha512-ydbxtJZ76JPAYAOsziih9KRqm3V+e7/qdKwPu7hl3yaEbINqwM+QzdzT9Y1o5hhEgUEZANtF2BjCYrFJCZt38w==}
+
+  '@cloudflare/workers-types@5.20261210.1':
+    resolution: {integrity: sha512-Vd0mQBI15mjxeXNt8Md6pALkdVQmVoMzN96TEFQscaku8O//kbYFBQI9KDLMPFNZs2sEFutGhwWgYiS0sfgsGg==}
 
   '@cloudflare/workers-utils@0.64.0':
     resolution: {integrity: sha512-zTdNDrMpMIjDNU1dAT82/oiPbzdZEQLCQ4cW2FahzfPu0TeyjDRvbfk633MCqcu4W+LOAMYixLQv6fzbEzQJAg==}
@@ -2170,9 +2170,9 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261208.1':
     optional: true
 
-  '@cloudflare/workers-types@5.20261125.1': {}
-
   '@cloudflare/workers-types@5.20261208.1': {}
+
+  '@cloudflare/workers-types@5.20261210.1': {}
 
   '@cloudflare/workers-utils@0.64.0(vitest@5.1.2(@types/node@26.6.12)(vite@8.3.4(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.15)))':
     dependencies:
@@ -2906,9 +2906,9 @@ snapshots:
       esbuild: 0.25.12
       tsx: 4.23.15
 
-  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261125.1):
+  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261210.1):
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261125.1
+      '@cloudflare/workers-types': 5.20261210.1
 
   dunder-proto@1.0.1:
     dependencies:
