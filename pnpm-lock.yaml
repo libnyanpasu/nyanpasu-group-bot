@@ -196,7 +196,7 @@ importers:
         version: 1.46.0(supports-color@10.2.2)
       hono:
         specifier: ^5.0.0
-        version: 5.0.3
+        version: 5.0.8
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20261010.1
@@ -1662,8 +1662,8 @@ packages:
     resolution: {integrity: sha512-/8Qw+iisrUdOMk+p2mjEHouMm/BBdBEN1DHh16wiTpRUZkxDG3PxexdjCvR+wvK3LWPdrEvnQbdrwpU954sPhg==}
     engines: {node: ^12.20.0 || >=14.13.1}
 
-  hono@5.0.3:
-    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+  hono@5.0.8:
+    resolution: {integrity: sha512-aqbUkZnz3AJIBk7bjIOivW3rsoYTgU0lQkP7u9HoPLu3z773Qtiiz93mZ7sd4fhYv/s84uubDV9m29fkLy/LVg==}
     engines: {node: '>=22.12.0'}
 
   json-schema-traverse@1.0.0:
@@ -2888,7 +2888,7 @@ snapshots:
       - encoding
       - supports-color
 
-  hono@5.0.3: {}
+  hono@5.0.8: {}
 
   json-schema-traverse@1.0.0: {}
 
